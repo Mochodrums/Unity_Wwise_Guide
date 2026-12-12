@@ -1,8 +1,2 @@
-# Unity-Music-Layers
-Unity template which allows composers to test layered compositions
+# Unity_Wwise Guide
 
-Video Tutorial:
-https://www.youtube.com/watch?v=HXBxrhnXDfk
-
-Optimized for Unity Version:
-2019.4.2f1

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{4D0D933E-0F6B-45D7-9C38-188F5E2A9D49}" SchemaVersion="110">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{4D0D933E-0F6B-45D7-9C38-188F5E2A9D49}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="Fts" ID="{841AE6AD-E9FE-4DBC-8419-ABB8A9F13FB8}">
+					<ChildrenList>
+						<Switch Name="Grass" ID="{DEB24E42-6B1E-488F-BC3A-0931C0925F65}"/>
+						<Switch Name="Concrete" ID="{92A9CA03-061B-490F-9060-7843C60E327B}"/>
+						<Switch Name="Fire" ID="{59EE27C8-6954-450D-B30F-18478C71BE6C}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

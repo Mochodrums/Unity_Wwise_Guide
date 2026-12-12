@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{323674BC-70BE-4874-A0C3-F9E105A6D19E}" SchemaVersion="110">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{323674BC-70BE-4874-A0C3-F9E105A6D19E}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Tension_Forest" ID="{2F5726A0-83DD-4BB9-9BC4-FD9EAF689F2C}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="17"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

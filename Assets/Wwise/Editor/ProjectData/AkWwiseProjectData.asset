@@ -1,0 +1,1168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b6e8579646044ba5b1fc6d73840c849, type: 3}
+  m_Name: AkWwiseProjectData
+  m_EditorClassIdentifier: 
+  AcousticTextureWwu:
+  - PhysicalPath: Virtual Acoustics/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Virtual Acoustics
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 56215b35cea6fe4caff6fba70ff98f07
+    ParentPath: Virtual Acoustics/Default Work Unit
+    guid: 56215b35cea6fe4caff6fba70ff98f07
+    GuidInternal: 
+    m_lastTime: -8584047471852527014
+    List: []
+  AuxBusWwu:
+  - PhysicalPath: Master-Mixer Hierarchy/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Master-Mixer Hierarchy
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: f1282343c3c82f40bcfeeae667defed0
+    ParentPath: Master-Mixer Hierarchy/Default Work Unit
+    guid: f1282343c3c82f40bcfeeae667defed0
+    GuidInternal: 
+    m_lastTime: -8584047471852843423
+    List:
+    - name: Master Audio Bus
+      guid: d8a41415a61d2a41a17e75ca0c2149f3
+      id: 3803692087
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: f1282343c3c82f40bcfeeae667defed0
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      Path: Master-Mixer Hierarchy/Default Work Unit/Master Audio Bus
+  BankWwu:
+  - PhysicalPath: SoundBanks/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: SoundBanks
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: eef81cf88707a5478b23c76214cf9dea
+    ParentPath: SoundBanks/Default Work Unit
+    guid: eef81cf88707a5478b23c76214cf9dea
+    GuidInternal: 
+    m_lastTime: -8584046360194243832
+    List:
+    - name: Main
+      guid: 8624ad9e4d28bd4ca62b7e6ba1655516
+      id: 3161908922
+      PathAndIcons:
+      - ElementName: SoundBanks
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: eef81cf88707a5478b23c76214cf9dea
+      - ElementName: Main
+        ObjectType: 7
+        guid: 8624ad9e4d28bd4ca62b7e6ba1655516
+      Path: SoundBanks/Default Work Unit/Main
+  EventWwu:
+  - PhysicalPath: Events/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Events
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 5e85e903381a724d855dae087dae963a
+    ParentPath: Events/Default Work Unit
+    guid: 5e85e903381a724d855dae087dae963a
+    GuidInternal: 
+    m_lastTime: -8584045923786665882
+    List:
+    - name: Beach
+      guid: 0defb7e821e78b4eaa5d7da4776f4e83
+      id: 4075332698
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: BEACH
+        ObjectType: 4
+        guid: 6b06306e4d8f0843afb597df7d8b293c
+      - ElementName: Beach
+        ObjectType: 3
+        guid: 0defb7e821e78b4eaa5d7da4776f4e83
+      Path: Events/Default Work Unit/BEACH/Beach
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: BEACH
+      guid: 6b06306e4d8f0843afb597df7d8b293c
+      id: 4075332698
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: BEACH
+        ObjectType: 4
+        guid: 6b06306e4d8f0843afb597df7d8b293c
+      Path: Events/Default Work Unit/BEACH
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Beach_Bonus
+      guid: 6e73ee60cc6fd441bea00ddb315e55eb
+      id: 1334989106
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: BEACH
+        ObjectType: 4
+        guid: 6b06306e4d8f0843afb597df7d8b293c
+      - ElementName: Beach_Bonus
+        ObjectType: 3
+        guid: 6e73ee60cc6fd441bea00ddb315e55eb
+      Path: Events/Default Work Unit/BEACH/Beach_Bonus
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Cave
+      guid: e0ec02838d6de446a78f80a15b9ed971
+      id: 4122393694
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: CAVE
+        ObjectType: 4
+        guid: e473e8213568bd44a959bde5d22f4398
+      - ElementName: Cave
+        ObjectType: 3
+        guid: e0ec02838d6de446a78f80a15b9ed971
+      Path: Events/Default Work Unit/CAVE/Cave
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: CAVE
+      guid: e473e8213568bd44a959bde5d22f4398
+      id: 4122393694
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: CAVE
+        ObjectType: 4
+        guid: e473e8213568bd44a959bde5d22f4398
+      Path: Events/Default Work Unit/CAVE
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cave_Bonus
+      guid: e69bbb95eab240478b3e96d5b1dff1b2
+      id: 3819098726
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: CAVE
+        ObjectType: 4
+        guid: e473e8213568bd44a959bde5d22f4398
+      - ElementName: Cave_Bonus
+        ObjectType: 3
+        guid: e69bbb95eab240478b3e96d5b1dff1b2
+      Path: Events/Default Work Unit/CAVE/Cave_Bonus
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: FOREST
+      guid: c0f4a676c8590b41ad9922633b9f6253
+      id: 491961918
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: FOREST
+        ObjectType: 4
+        guid: c0f4a676c8590b41ad9922633b9f6253
+      Path: Events/Default Work Unit/FOREST
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Forest_Bonus
+      guid: 6fd4a4822273fb40be1381ebdca80b0d
+      id: 3860124422
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: FOREST
+        ObjectType: 4
+        guid: c0f4a676c8590b41ad9922633b9f6253
+      - ElementName: Forest_Bonus
+        ObjectType: 3
+        guid: 6fd4a4822273fb40be1381ebdca80b0d
+      Path: Events/Default Work Unit/FOREST/Forest_Bonus
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: ForestA
+      guid: cb46799d27b2c8459c258fd5b93cc101
+      id: 1732344827
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: FOREST
+        ObjectType: 4
+        guid: c0f4a676c8590b41ad9922633b9f6253
+      - ElementName: ForestA
+        ObjectType: 3
+        guid: cb46799d27b2c8459c258fd5b93cc101
+      Path: Events/Default Work Unit/FOREST/ForestA
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: ForestB
+      guid: cefb39f12cc75e4e9e7fa66d59b34cb5
+      id: 1732344824
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: FOREST
+        ObjectType: 4
+        guid: c0f4a676c8590b41ad9922633b9f6253
+      - ElementName: ForestB
+        ObjectType: 3
+        guid: cefb39f12cc75e4e9e7fa66d59b34cb5
+      Path: Events/Default Work Unit/FOREST/ForestB
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Play_Fts
+      guid: 1dbec7efab6d5448ac7d0b1e50846ab6
+      id: 2538959999
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Play_Fts
+        ObjectType: 3
+        guid: 1dbec7efab6d5448ac7d0b1e50846ab6
+      Path: Events/Default Work Unit/Play_Fts
+      maxAttenuation: 0
+      maxDuration: 0.6024375
+      minDuration: 0.27060416
+    - name: Play_Sfx
+      guid: 91db7a12f4022443b440e1b08b0ba498
+      id: 3141129795
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Play_Sfx
+        ObjectType: 3
+        guid: 91db7a12f4022443b440e1b08b0ba498
+      Path: Events/Default Work Unit/Play_Sfx
+      maxAttenuation: 0
+      maxDuration: 1.944323
+      minDuration: 1.944323
+    - name: Start
+      guid: c719984b6b8f3c41beaa59677da0ef5a
+      id: 1281810935
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Start
+        ObjectType: 3
+        guid: c719984b6b8f3c41beaa59677da0ef5a
+      Path: Events/Default Work Unit/Start
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Stop_All
+      guid: 65fe1fabb2455b4789c1606a49bde358
+      id: 452547817
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Stop_All
+        ObjectType: 3
+        guid: 65fe1fabb2455b4789c1606a49bde358
+      Path: Events/Default Work Unit/Stop_All
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Tension
+      guid: ee21f5e0089e0d4290a62e8f4e94eb46
+      id: 1571361561
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Tension
+        ObjectType: 4
+        guid: ee21f5e0089e0d4290a62e8f4e94eb46
+      Path: Events/Default Work Unit/Tension
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: TENSION_0
+      guid: 45c30b1842872645b8cc10d83d3fa767
+      id: 2191799932
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Tension
+        ObjectType: 4
+        guid: ee21f5e0089e0d4290a62e8f4e94eb46
+      - ElementName: TENSION_0
+        ObjectType: 3
+        guid: 45c30b1842872645b8cc10d83d3fa767
+      Path: Events/Default Work Unit/Tension/TENSION_0
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: TENSION_100
+      guid: 4ea71610a878ae4bb8a5e35b009224d8
+      id: 38549221
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Tension
+        ObjectType: 4
+        guid: ee21f5e0089e0d4290a62e8f4e94eb46
+      - ElementName: TENSION_100
+        ObjectType: 3
+        guid: 4ea71610a878ae4bb8a5e35b009224d8
+      Path: Events/Default Work Unit/Tension/TENSION_100
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: TENSION_50
+      guid: 8efb76ba23b8e445b8c2648b23a96bac
+      id: 562151499
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: Tension
+        ObjectType: 4
+        guid: ee21f5e0089e0d4290a62e8f4e94eb46
+      - ElementName: TENSION_50
+        ObjectType: 3
+        guid: 8efb76ba23b8e445b8c2648b23a96bac
+      Path: Events/Default Work Unit/Tension/TENSION_50
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Whale
+      guid: fda6ce1561245a4c8460353d97d08d49
+      id: 2774797848
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 5e85e903381a724d855dae087dae963a
+      - ElementName: BEACH
+        ObjectType: 4
+        guid: 6b06306e4d8f0843afb597df7d8b293c
+      - ElementName: Whale
+        ObjectType: 3
+        guid: fda6ce1561245a4c8460353d97d08d49
+      Path: Events/Default Work Unit/BEACH/Whale
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+  RtpcWwu:
+  - PhysicalPath: Game Parameters/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Game Parameters
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: bc743632be707448a0c3f9e105a6d19e
+    ParentPath: Game Parameters/Default Work Unit
+    guid: bc743632be707448a0c3f9e105a6d19e
+    GuidInternal: 
+    m_lastTime: -8584047126205587332
+    List:
+    - name: Tension_Forest
+      guid: a026572fdd83b94b9bc4fd9eaf689f2c
+      id: 950780167
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: bc743632be707448a0c3f9e105a6d19e
+      - ElementName: Tension_Forest
+        ObjectType: 13
+        guid: a026572fdd83b94b9bc4fd9eaf689f2c
+      Path: Game Parameters/Default Work Unit/Tension_Forest
+  StateWwu:
+  - PhysicalPath: States/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: States
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 69715e1fd2b6864e9c4df8d9ffb75173
+    ParentPath: States/Default Work Unit
+    guid: 69715e1fd2b6864e9c4df8d9ffb75173
+    GuidInternal: 
+    m_lastTime: -8584045923786721366
+    List:
+    - name: Beach_Bonus
+      guid: 27b031e7b37825438fa1eae60c413069
+      id: 1334989106
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Switches_Bonus
+        ObjectType: 4
+        guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      - ElementName: Beach_Bonus
+        ObjectType: 9
+        guid: 27b031e7b37825438fa1eae60c413069
+      Path: States/Default Work Unit/Switches_Bonus/Beach_Bonus
+      values:
+      - name: Beach
+        guid: 191a8f91bb72644eb70a9edc99a2b6be
+        id: 4075332698
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Beach_Bonus
+          ObjectType: 9
+          guid: 27b031e7b37825438fa1eae60c413069
+        - ElementName: Beach
+          ObjectType: 8
+          guid: 191a8f91bb72644eb70a9edc99a2b6be
+      - name: Bonus
+        guid: 0201479bdc1fab42a68491ee62b3fb92
+        id: 2356001030
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Beach_Bonus
+          ObjectType: 9
+          guid: 27b031e7b37825438fa1eae60c413069
+        - ElementName: Bonus
+          ObjectType: 8
+          guid: 0201479bdc1fab42a68491ee62b3fb92
+      - name: None
+        guid: 7e3166dc40075f48b09a640a10decbc4
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Beach_Bonus
+          ObjectType: 9
+          guid: 27b031e7b37825438fa1eae60c413069
+        - ElementName: None
+          ObjectType: 8
+          guid: 7e3166dc40075f48b09a640a10decbc4
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Beach_Whale
+      guid: 1d0d85592617e447809e80431affb210
+      id: 540604660
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Switches_Bonus
+        ObjectType: 4
+        guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      - ElementName: Beach_Whale
+        ObjectType: 9
+        guid: 1d0d85592617e447809e80431affb210
+      Path: States/Default Work Unit/Switches_Bonus/Beach_Whale
+      values:
+      - name: Beach
+        guid: 499b7e5465fef34583272dc522db7e90
+        id: 4075332698
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Beach_Whale
+          ObjectType: 9
+          guid: 1d0d85592617e447809e80431affb210
+        - ElementName: Beach
+          ObjectType: 8
+          guid: 499b7e5465fef34583272dc522db7e90
+      - name: None
+        guid: 03d3e4f3eee47a43a68c2a6833a29b7c
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Beach_Whale
+          ObjectType: 9
+          guid: 1d0d85592617e447809e80431affb210
+        - ElementName: None
+          ObjectType: 8
+          guid: 03d3e4f3eee47a43a68c2a6833a29b7c
+      - name: Whale
+        guid: 1cd782f9af2d0c4c9736504fe3157607
+        id: 2774797848
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Beach_Whale
+          ObjectType: 9
+          guid: 1d0d85592617e447809e80431affb210
+        - ElementName: Whale
+          ObjectType: 8
+          guid: 1cd782f9af2d0c4c9736504fe3157607
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Cave_Bonus
+      guid: 5d9bba0c0ce0654f842c88e847d5f1c0
+      id: 3819098726
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Switches_Bonus
+        ObjectType: 4
+        guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      - ElementName: Cave_Bonus
+        ObjectType: 9
+        guid: 5d9bba0c0ce0654f842c88e847d5f1c0
+      Path: States/Default Work Unit/Switches_Bonus/Cave_Bonus
+      values:
+      - name: Bonus
+        guid: 6c0ff7d18d1245439e43ef73897caf53
+        id: 2356001030
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Cave_Bonus
+          ObjectType: 9
+          guid: 5d9bba0c0ce0654f842c88e847d5f1c0
+        - ElementName: Bonus
+          ObjectType: 8
+          guid: 6c0ff7d18d1245439e43ef73897caf53
+      - name: Cave
+        guid: b5d623ce4519774296ef4923b8635087
+        id: 4122393694
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Cave_Bonus
+          ObjectType: 9
+          guid: 5d9bba0c0ce0654f842c88e847d5f1c0
+        - ElementName: Cave
+          ObjectType: 8
+          guid: b5d623ce4519774296ef4923b8635087
+      - name: None
+        guid: e3c3c7dc4271f045b29001bd4b8b7e71
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Cave_Bonus
+          ObjectType: 9
+          guid: 5d9bba0c0ce0654f842c88e847d5f1c0
+        - ElementName: None
+          ObjectType: 8
+          guid: e3c3c7dc4271f045b29001bd4b8b7e71
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Forest_Bonus
+      guid: 248536e808756f43881cd4edacb04c95
+      id: 3860124422
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Switches_Bonus
+        ObjectType: 4
+        guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      - ElementName: Forest_Bonus
+        ObjectType: 9
+        guid: 248536e808756f43881cd4edacb04c95
+      Path: States/Default Work Unit/Switches_Bonus/Forest_Bonus
+      values:
+      - name: Bonus
+        guid: bb1c6d61219af346bad4236d32bc4cd8
+        id: 2356001030
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Forest_Bonus
+          ObjectType: 9
+          guid: 248536e808756f43881cd4edacb04c95
+        - ElementName: Bonus
+          ObjectType: 8
+          guid: bb1c6d61219af346bad4236d32bc4cd8
+      - name: Forest
+        guid: 9cb61145674b784597305122531ef92e
+        id: 491961918
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Forest_Bonus
+          ObjectType: 9
+          guid: 248536e808756f43881cd4edacb04c95
+        - ElementName: Forest
+          ObjectType: 8
+          guid: 9cb61145674b784597305122531ef92e
+      - name: None
+        guid: ad900ef367f6a74397654ace0a825186
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: Forest_Bonus
+          ObjectType: 9
+          guid: 248536e808756f43881cd4edacb04c95
+        - ElementName: None
+          ObjectType: 8
+          guid: ad900ef367f6a74397654ace0a825186
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: ForestA_B
+      guid: 8667e73b89259d448f6980bfd531fd81
+      id: 635963960
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Switches_Bonus
+        ObjectType: 4
+        guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      - ElementName: ForestA_B
+        ObjectType: 9
+        guid: 8667e73b89259d448f6980bfd531fd81
+      Path: States/Default Work Unit/Switches_Bonus/ForestA_B
+      values:
+      - name: ForestA
+        guid: ec74887883615a44867ea2ab8a05f77a
+        id: 1732344827
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: ForestA_B
+          ObjectType: 9
+          guid: 8667e73b89259d448f6980bfd531fd81
+        - ElementName: ForestA
+          ObjectType: 8
+          guid: ec74887883615a44867ea2ab8a05f77a
+      - name: ForestB
+        guid: 9525b6b3d1b43a43990e154b9d3afade
+        id: 1732344824
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: ForestA_B
+          ObjectType: 9
+          guid: 8667e73b89259d448f6980bfd531fd81
+        - ElementName: ForestB
+          ObjectType: 8
+          guid: 9525b6b3d1b43a43990e154b9d3afade
+      - name: None
+        guid: f36f080f4df7bc4193249f4d4063ea8b
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Switches_Bonus
+          ObjectType: 4
+          guid: cabb696e6dc0c94d81a7b27f4f06c59e
+        - ElementName: ForestA_B
+          ObjectType: 9
+          guid: 8667e73b89259d448f6980bfd531fd81
+        - ElementName: None
+          ObjectType: 8
+          guid: f36f080f4df7bc4193249f4d4063ea8b
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Master
+      guid: 1418960b6355ee4e86b3ca897ad517c4
+      id: 4056684167
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Master
+        ObjectType: 9
+        guid: 1418960b6355ee4e86b3ca897ad517c4
+      Path: States/Default Work Unit/Master
+      values:
+      - name: Beach
+        guid: ba5328bd0bf472458b15851e26ba2541
+        id: 4075332698
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Master
+          ObjectType: 9
+          guid: 1418960b6355ee4e86b3ca897ad517c4
+        - ElementName: Beach
+          ObjectType: 8
+          guid: ba5328bd0bf472458b15851e26ba2541
+      - name: Cave
+        guid: f6ca9ae28eeda348a8a90ac7a9390b2d
+        id: 4122393694
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Master
+          ObjectType: 9
+          guid: 1418960b6355ee4e86b3ca897ad517c4
+        - ElementName: Cave
+          ObjectType: 8
+          guid: f6ca9ae28eeda348a8a90ac7a9390b2d
+      - name: Forest
+        guid: 4bd1a3bde2854a4cb8568e9722f08f1d
+        id: 491961918
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Master
+          ObjectType: 9
+          guid: 1418960b6355ee4e86b3ca897ad517c4
+        - ElementName: Forest
+          ObjectType: 8
+          guid: 4bd1a3bde2854a4cb8568e9722f08f1d
+      - name: None
+        guid: 97da318cc9a0cb4aa6697e444fd91abf
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Master
+          ObjectType: 9
+          guid: 1418960b6355ee4e86b3ca897ad517c4
+        - ElementName: None
+          ObjectType: 8
+          guid: 97da318cc9a0cb4aa6697e444fd91abf
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Switches_Bonus
+      guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      id: 2841930805
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Switches_Bonus
+        ObjectType: 4
+        guid: cabb696e6dc0c94d81a7b27f4f06c59e
+      Path: States/Default Work Unit/Switches_Bonus
+      values: []
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Tension
+      guid: c63473d64d31944ea4a2baaf4c8b9b56
+      id: 1571361561
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 69715e1fd2b6864e9c4df8d9ffb75173
+      - ElementName: Tension
+        ObjectType: 9
+        guid: c63473d64d31944ea4a2baaf4c8b9b56
+      Path: States/Default Work Unit/Tension
+      values:
+      - name: Full
+        guid: f05097fe85cad6469138a16786087568
+        id: 2510516222
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Tension
+          ObjectType: 9
+          guid: c63473d64d31944ea4a2baaf4c8b9b56
+        - ElementName: Full
+          ObjectType: 8
+          guid: f05097fe85cad6469138a16786087568
+      - name: Half
+        guid: a31e53391242c846b8a49d54d1ab3bbc
+        id: 3633416822
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Tension
+          ObjectType: 9
+          guid: c63473d64d31944ea4a2baaf4c8b9b56
+        - ElementName: Half
+          ObjectType: 8
+          guid: a31e53391242c846b8a49d54d1ab3bbc
+      - name: None
+        guid: 68af5150f656f84da7be3e8c85497f66
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Tension
+          ObjectType: 9
+          guid: c63473d64d31944ea4a2baaf4c8b9b56
+        - ElementName: None
+          ObjectType: 8
+          guid: 68af5150f656f84da7be3e8c85497f66
+      - name: Zero
+        guid: 4c191508fc9010489230ada91b337a3e
+        id: 766521211
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 69715e1fd2b6864e9c4df8d9ffb75173
+        - ElementName: Tension
+          ObjectType: 9
+          guid: c63473d64d31944ea4a2baaf4c8b9b56
+        - ElementName: Zero
+          ObjectType: 8
+          guid: 4c191508fc9010489230ada91b337a3e
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+  SwitchWwu:
+  - PhysicalPath: Switches/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Switches
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: 3e930d4d6b0fd7459c38188f5e2a9d49
+    ParentPath: Switches/Default Work Unit
+    guid: 3e930d4d6b0fd7459c38188f5e2a9d49
+    GuidInternal: 
+    m_lastTime: -8584045923786754216
+    List:
+    - name: Fts
+      guid: ade61a84fee9bc4d8419abb8a9f13fb8
+      id: 999249646
+      PathAndIcons:
+      - ElementName: Switches
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 3e930d4d6b0fd7459c38188f5e2a9d49
+      - ElementName: Fts
+        ObjectType: 11
+        guid: ade61a84fee9bc4d8419abb8a9f13fb8
+      Path: Switches/Default Work Unit/Fts
+      values:
+      - name: Concrete
+        guid: 03caa9921b060f4990607843c60e327b
+        id: 841620460
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 3e930d4d6b0fd7459c38188f5e2a9d49
+        - ElementName: Fts
+          ObjectType: 11
+          guid: ade61a84fee9bc4d8419abb8a9f13fb8
+        - ElementName: Concrete
+          ObjectType: 10
+          guid: 03caa9921b060f4990607843c60e327b
+      - name: Fire
+        guid: c827ee5954690d45b30f18478c71be6c
+        id: 2678880713
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 3e930d4d6b0fd7459c38188f5e2a9d49
+        - ElementName: Fts
+          ObjectType: 11
+          guid: ade61a84fee9bc4d8419abb8a9f13fb8
+        - ElementName: Fire
+          ObjectType: 10
+          guid: c827ee5954690d45b30f18478c71be6c
+      - name: Grass
+        guid: 424eb2de1e6b8f48bc3a0931c0925f65
+        id: 4248645337
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 3e930d4d6b0fd7459c38188f5e2a9d49
+        - ElementName: Fts
+          ObjectType: 11
+          guid: ade61a84fee9bc4d8419abb8a9f13fb8
+        - ElementName: Grass
+          ObjectType: 10
+          guid: 424eb2de1e6b8f48bc3a0931c0925f65
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+  TriggerWwu:
+  - PhysicalPath: Triggers/Default Work Unit.wwu
+    PathAndIcons:
+    - ElementName: Triggers
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Default Work Unit
+      ObjectType: 12
+      guid: b4cc46724852704f910d25c996bbbd24
+    ParentPath: Triggers/Default Work Unit
+    guid: b4cc46724852704f910d25c996bbbd24
+    GuidInternal: 
+    m_lastTime: -8584047471852644848
+    List: []
+  ExpandedFileSystemItemIds: 
+  ExpandedWaapiItemIds: 0500000006000000070000000a0000000d0000001300000014000000170000001800000019000000
+  AutoSyncSelection: 0
+  autoPopulateEnabled: 1
+  currentDataSource: 0
+  CurrentPluginConfig: 

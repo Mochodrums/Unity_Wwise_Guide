@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="145">
+	<RootPaths>
+		<ProjectRoot>../..</ProjectRoot>
+		<SourceFilesRoot>../../.cache/Mac</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>.</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{0F234984-563A-3B01-31C7-AC6252843BE9}">
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="3803692087" Name="Master Audio Bus"/>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="950780167" Name="Tension_Forest"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="540604660" Name="Beach_Whale">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="2774797848" Name="Whale"/>
+						<State Id="4075332698" Name="Beach"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="635963960" Name="ForestA_B">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="1732344824" Name="ForestB"/>
+						<State Id="1732344827" Name="ForestA"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="1334989106" Name="Beach_Bonus">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="2356001030" Name="Bonus"/>
+						<State Id="4075332698" Name="Beach"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="1571361561" Name="Tension">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="766521211" Name="Zero"/>
+						<State Id="2510516222" Name="Full"/>
+						<State Id="3633416822" Name="Half"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3819098726" Name="Cave_Bonus">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="2356001030" Name="Bonus"/>
+						<State Id="4122393694" Name="Cave"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3860124422" Name="Forest_Bonus">
+					<States>
+						<State Id="491961918" Name="Forest"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2356001030" Name="Bonus"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="4056684167" Name="Master">
+					<States>
+						<State Id="491961918" Name="Forest"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="4075332698" Name="Beach"/>
+						<State Id="4122393694" Name="Cave"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="999249646" Name="Fts">
+					<Switches>
+						<Switch Id="841620460" Name="Concrete"/>
+						<Switch Id="2678880713" Name="Fire"/>
+						<Switch Id="4248645337" Name="Grass"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{13B6A5CA-2948-1D4B-DBE7-F6F09F5C5396}">
+			<ShortName>Main</ShortName>
+			<Path>Main.bnk</Path>
+			<Media>
+				<File Id="27111714" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGA3.3.wav</ShortName>
+					<CachePath>SFX/JGA3.3_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="28982990" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGA3.2.wav</ShortName>
+					<CachePath>SFX/JGA3.2_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="43495762" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGTRAN_BtoA.wav</ShortName>
+					<CachePath>SFX/JGTRAN_BtoA_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="61963478" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGINTRO.wav</ShortName>
+					<CachePath>SFX/JGINTRO_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="136023569" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>BONOSending.wav</ShortName>
+					<CachePath>SFX/BONOSending_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="244847962" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>BONOSIntro.wav</ShortName>
+					<CachePath>SFX/BONOSIntro_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="320118429" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>LOOP A.wav</ShortName>
+					<CachePath>SFX/LOOP A_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="470388250" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Concrete02.wav</ShortName>
+					<CachePath>SFX/Concrete02_10C4C929.wem</CachePath>
+				</File>
+				<File Id="516311306" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGB2.2.wav</ShortName>
+					<CachePath>SFX/JGB2.2_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="520008135" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Cartoon, Boing, Climb, Run SND5930 1.wav</ShortName>
+					<CachePath>SFX/Cartoon, Boing, Climb, Run SND5930 1_10C4C929.wem</CachePath>
+				</File>
+				<File Id="560972495" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGB2INTRO02.wav</ShortName>
+					<CachePath>SFX/JGB2INTRO02_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="605866825" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGA3.1.wav</ShortName>
+					<CachePath>SFX/JGA3.1_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="611521703" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Fire01.wav</ShortName>
+					<CachePath>SFX/Fire01_10C4C929.wem</CachePath>
+				</File>
+				<File Id="627510465" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Grass01.wav</ShortName>
+					<CachePath>SFX/Grass01_10C4C929.wem</CachePath>
+				</File>
+				<File Id="663243034" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGA1.wav</ShortName>
+					<CachePath>SFX/JGA1_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="709315332" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Fire02.wav</ShortName>
+					<CachePath>SFX/Fire02_10C4C929.wem</CachePath>
+				</File>
+				<File Id="745498317" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGB2INTRO01.wav</ShortName>
+					<CachePath>SFX/JGB2INTRO01_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="757849556" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>CaveIntro.wav</ShortName>
+					<CachePath>SFX/CaveIntro_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="805478359" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Grass02.wav</ShortName>
+					<CachePath>SFX/Grass02_10C4C929.wem</CachePath>
+				</File>
+				<File Id="853663299" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Cave.wav</ShortName>
+					<CachePath>SFX/Cave_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="947051669" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>LOOP B.wav</ShortName>
+					<CachePath>SFX/LOOP B_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="951695538" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGB2.1.wav</ShortName>
+					<CachePath>SFX/JGB2.1_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="963234928" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Concrete01.wav</ShortName>
+					<CachePath>SFX/Concrete01_10C4C929.wem</CachePath>
+				</File>
+				<File Id="1006519347" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>BONOSLoop.wav</ShortName>
+					<CachePath>SFX/BONOSLoop_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="1023469348" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>BETRAN.wav</ShortName>
+					<CachePath>SFX/BETRAN_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="1031359742" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGTRAN_AtoB.wav</ShortName>
+					<CachePath>SFX/JGTRAN_AtoB_D79FB2B7.wem</CachePath>
+				</File>
+				<File Id="1053262650" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>JGA2.wav</ShortName>
+					<CachePath>SFX/JGA2_D79FB2B7.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="4075332698" Name="Beach" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="540604660" Id="4075332698" Name="Beach"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="1334989106" Name="Beach_Bonus" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1334989106" Id="2356001030" Name="Bonus"/>
+						<ActionSetStateEntry GroupId="4056684167" Id="4075332698" Name="Beach"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="4122393694" Name="Cave" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="3819098726" Id="4122393694" Name="Cave"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3819098726" Name="Cave_Bonus" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="3819098726" Id="2356001030" Name="Bonus"/>
+						<ActionSetStateEntry GroupId="4056684167" Id="4122393694" Name="Cave"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="3860124422" Name="Forest_Bonus" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="4056684167" Id="491961918" Name="Forest"/>
+						<ActionSetStateEntry GroupId="3860124422" Id="2356001030" Name="Bonus"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="1732344827" Name="ForestA" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="4056684167" Id="491961918" Name="Forest"/>
+						<ActionSetStateEntry GroupId="635963960" Id="1732344827" Name="ForestA"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="1732344824" Name="ForestB" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="4056684167" Id="491961918" Name="Forest"/>
+						<ActionSetStateEntry GroupId="635963960" Id="1732344824" Name="ForestB"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2538959999" Name="Play_Fts" DurationType="OneShot" DurationMin="0.27060416" DurationMax="0.6024375">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="999249646" Id="841620460" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="470388250"/>
+								<MediaRef Id="963234928"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="999249646" Id="4248645337"/>
+							<MediaRefs>
+								<MediaRef Id="627510465"/>
+								<MediaRef Id="805478359"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="999249646" Id="2678880713"/>
+							<MediaRefs>
+								<MediaRef Id="611521703"/>
+								<MediaRef Id="709315332"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
+				<Event Id="3141129795" Name="Play_Sfx" DurationType="OneShot" DurationMin="1.944323" DurationMax="1.944323">
+					<MediaRefs>
+						<MediaRef Id="520008135"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1281810935" Name="Start" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="4056684167" Id="4075332698"/>
+							<MediaRefs>
+								<MediaRef Id="136023569"/>
+							</MediaRefs>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1334989106" Id="2356001030"/>
+									<MediaRefs>
+										<MediaRef Id="136023569"/>
+										<MediaRef Id="244847962"/>
+										<MediaRef Id="1006519347"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="1334989106" Id="4075332698"/>
+									<MediaRefs>
+										<MediaRef Id="1023469348"/>
+									</MediaRefs>
+									<Children>
+										<SwitchContainer>
+											<SwitchValue GroupType="State" GroupId="540604660" Id="4075332698"/>
+											<MediaRefs>
+												<MediaRef Id="320118429"/>
+											</MediaRefs>
+										</SwitchContainer>
+										<SwitchContainer>
+											<SwitchValue GroupType="State" GroupId="540604660" Id="2774797848"/>
+											<MediaRefs>
+												<MediaRef Id="947051669"/>
+												<MediaRef Id="1023469348"/>
+											</MediaRefs>
+										</SwitchContainer>
+									</Children>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="4056684167" Id="4122393694"/>
+							<MediaRefs>
+								<MediaRef Id="136023569"/>
+							</MediaRefs>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3819098726" Id="4122393694"/>
+									<MediaRefs>
+										<MediaRef Id="757849556"/>
+										<MediaRef Id="853663299"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3819098726" Id="2356001030"/>
+									<MediaRefs>
+										<MediaRef Id="136023569"/>
+										<MediaRef Id="244847962"/>
+										<MediaRef Id="1006519347"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="4056684167" Id="491961918"/>
+							<MediaRefs>
+								<MediaRef Id="136023569"/>
+							</MediaRefs>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3860124422" Id="2356001030"/>
+									<MediaRefs>
+										<MediaRef Id="136023569"/>
+										<MediaRef Id="244847962"/>
+										<MediaRef Id="1006519347"/>
+									</MediaRefs>
+								</SwitchContainer>
+								<SwitchContainer>
+									<SwitchValue GroupType="State" GroupId="3860124422" Id="491961918"/>
+									<MediaRefs>
+										<MediaRef Id="43495762"/>
+										<MediaRef Id="1031359742"/>
+									</MediaRefs>
+									<Children>
+										<SwitchContainer>
+											<SwitchValue GroupType="State" GroupId="635963960" Id="1732344827"/>
+											<MediaRefs>
+												<MediaRef Id="27111714"/>
+												<MediaRef Id="28982990"/>
+												<MediaRef Id="61963478"/>
+												<MediaRef Id="605866825"/>
+												<MediaRef Id="663243034"/>
+												<MediaRef Id="1053262650"/>
+											</MediaRefs>
+										</SwitchContainer>
+										<SwitchContainer>
+											<SwitchValue GroupType="State" GroupId="635963960" Id="1732344824"/>
+											<MediaRefs>
+												<MediaRef Id="43495762"/>
+												<MediaRef Id="516311306"/>
+												<MediaRef Id="560972495"/>
+												<MediaRef Id="745498317"/>
+												<MediaRef Id="951695538"/>
+												<MediaRef Id="1031359742"/>
+											</MediaRefs>
+										</SwitchContainer>
+									</Children>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="3860124422" Id="491961918" Name="Forest"/>
+						<ActionSetStateEntry GroupId="4056684167" Id="748895195" Name="None"/>
+						<ActionSetStateEntry GroupId="1571361561" Id="766521211" Name="Zero"/>
+						<ActionSetStateEntry GroupId="635963960" Id="1732344827" Name="ForestA"/>
+						<ActionSetStateEntry GroupId="1334989106" Id="4075332698" Name="Beach"/>
+						<ActionSetStateEntry GroupId="3819098726" Id="4122393694" Name="Cave"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="452547817" Name="Stop_All" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="2191799932" Name="TENSION_0" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1571361561" Id="766521211" Name="Zero"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="38549221" Name="TENSION_100" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1571361561" Id="2510516222" Name="Full"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="562151499" Name="TENSION_50" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="1571361561" Id="3633416822" Name="Half"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2774797848" Name="Whale" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="540604660" Id="2774797848" Name="Whale"/>
+						<ActionSetStateEntry GroupId="4056684167" Id="4075332698" Name="Beach"/>
+					</ActionSetState>
+				</Event>
+			</Events>
+			<StateGroups>
+				<StateGroup Id="540604660" Name="Beach_Whale">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="2774797848" Name="Whale"/>
+						<State Id="4075332698" Name="Beach"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="635963960" Name="ForestA_B">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="1732344824" Name="ForestB"/>
+						<State Id="1732344827" Name="ForestA"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="1334989106" Name="Beach_Bonus">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="2356001030" Name="Bonus"/>
+						<State Id="4075332698" Name="Beach"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="1571361561" Name="Tension">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="766521211" Name="Zero"/>
+						<State Id="2510516222" Name="Full"/>
+						<State Id="3633416822" Name="Half"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3819098726" Name="Cave_Bonus">
+					<States>
+						<State Id="748895195" Name="None"/>
+						<State Id="2356001030" Name="Bonus"/>
+						<State Id="4122393694" Name="Cave"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="3860124422" Name="Forest_Bonus">
+					<States>
+						<State Id="491961918" Name="Forest"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="2356001030" Name="Bonus"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="4056684167" Name="Master">
+					<States>
+						<State Id="491961918" Name="Forest"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="4075332698" Name="Beach"/>
+						<State Id="4122393694" Name="Cave"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="999249646" Name="Fts">
+					<Switches>
+						<Switch Id="841620460" Name="Concrete"/>
+						<Switch Id="2678880713" Name="Fire"/>
+						<Switch Id="4248645337" Name="Grass"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{B6A65ECB-0E9D-5646-2B46-0173D4CBAAAD}</FileHash>
+</SoundBanksInfo>

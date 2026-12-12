@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{18954FC1-AE92-4E85-8481-771D1C799EF0}" SchemaVersion="110">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{18954FC1-AE92-4E85-8481-771D1C799EF0}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="Sfx" ID="{1F89A308-A4A0-4A40-A49D-019A1B2559C5}" ShortID="1069918855">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{68585EC8-68BE-430E-872C-A7FBE7D3362D}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Cartoon, Boing, Climb, Run SND5930 1" ID="{FA00C439-2D82-4F69-BA28-F95DECBF6BC7}">
+							<Language>SFX</Language>
+							<AudioFile>Cartoon, Boing, Climb, Run SND5930 1.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="520008135"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Cartoon, Boing, Climb, Run SND5930 1" ID="{FA00C439-2D82-4F69-BA28-F95DECBF6BC7}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<SwitchContainer Name="Fts" ID="{E28CFCE3-DF42-4B01-B3E7-6D6AC933B89F}" ShortID="704795555">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+						</Reference>
+						<Reference Name="DefaultSwitchOrState">
+							<ObjectRef Name="Concrete" ID="{92A9CA03-061B-490F-9060-7843C60E327B}" WorkUnitID="{4D0D933E-0F6B-45D7-9C38-188F5E2A9D49}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+						</Reference>
+						<Reference Name="SwitchGroupOrStateGroup">
+							<ObjectRef Name="Fts" ID="{841AE6AD-E9FE-4DBC-8419-ABB8A9F13FB8}" WorkUnitID="{4D0D933E-0F6B-45D7-9C38-188F5E2A9D49}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Grass" ID="{63E69F39-0533-44A0-92A5-733421B95650}" ShortID="704086966">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Grass01" ID="{286904BB-BDAB-42F3-A0FA-22748757B0B3}" ShortID="1047534629">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Grass01" ID="{7C4EB6B2-17B2-4F5D-BA00-D5487AA46B0D}">
+											<Language>SFX</Language>
+											<AudioFile>Grass01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="627510465"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Grass01" ID="{7C4EB6B2-17B2-4F5D-BA00-D5487AA46B0D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Grass02" ID="{BA5F55C9-20E7-4DE6-AA7C-50D86895B5C1}" ShortID="33304804">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Grass02" ID="{B2A0DDF5-7C85-4D7D-9EB6-5E78C7746EBB}">
+											<Language>SFX</Language>
+											<AudioFile>Grass02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="805478359"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Grass02" ID="{B2A0DDF5-7C85-4D7D-9EB6-5E78C7746EBB}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Concrete" ID="{A3CED192-1ADA-4EA7-B127-3B2EACF93E42}" ShortID="82050613">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Concrete01" ID="{322ABCFB-E6FE-4EF8-8398-8B9B89867BA8}" ShortID="635764149">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Concrete01" ID="{DA45978A-71CD-439A-AD6F-57C7DC5FF055}">
+											<Language>SFX</Language>
+											<AudioFile>Concrete01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="963234928"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Concrete01" ID="{DA45978A-71CD-439A-AD6F-57C7DC5FF055}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Concrete02" ID="{DF870859-A48D-4ABB-9217-8EAE7E237D3F}" ShortID="210046295">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Concrete02" ID="{C2D740CF-F185-4B44-86EE-5DD645225AB6}">
+											<Language>SFX</Language>
+											<AudioFile>Concrete02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="470388250"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Concrete02" ID="{C2D740CF-F185-4B44-86EE-5DD645225AB6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Fire" ID="{6CE04C76-688B-4297-9743-29803A488068}" ShortID="541107300">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Fire01" ID="{535E0B17-7F5E-439A-AD9F-09F3DD619C4D}" ShortID="293407984">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Fire01" ID="{9E86E848-A595-4B0D-A598-B323216E5691}">
+											<Language>SFX</Language>
+											<AudioFile>Fire01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="611521703"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Fire01" ID="{9E86E848-A595-4B0D-A598-B323216E5691}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Fire02" ID="{EBABE37B-2E7E-4355-8AC5-56998AD2858E}" ShortID="139158194">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{71A6173E-8541-41C9-85ED-954B26E0C398}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{432328F1-C8C3-402F-BCFE-EAE667DEFED0}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Fire02" ID="{F7D57EC2-9261-4D8A-B607-0800B1A81DAA}">
+											<Language>SFX</Language>
+											<AudioFile>Fire02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="709315332"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Fire02" ID="{F7D57EC2-9261-4D8A-B607-0800B1A81DAA}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+					<GroupingInfo>
+						<GroupingBehaviorList>
+							<GroupingBehavior>
+								<ItemRef Name="Grass" ID="{63E69F39-0533-44A0-92A5-733421B95650}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Fire" ID="{6CE04C76-688B-4297-9743-29803A488068}"/>
+							</GroupingBehavior>
+							<GroupingBehavior>
+								<ItemRef Name="Concrete" ID="{A3CED192-1ADA-4EA7-B127-3B2EACF93E42}"/>
+							</GroupingBehavior>
+						</GroupingBehaviorList>
+						<GroupingList>
+							<Grouping>
+								<SwitchRef Name="Concrete" ID="{92A9CA03-061B-490F-9060-7843C60E327B}"/>
+								<ItemList>
+									<ItemRef Name="Concrete" ID="{A3CED192-1ADA-4EA7-B127-3B2EACF93E42}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Grass" ID="{DEB24E42-6B1E-488F-BC3A-0931C0925F65}"/>
+								<ItemList>
+									<ItemRef Name="Grass" ID="{63E69F39-0533-44A0-92A5-733421B95650}"/>
+								</ItemList>
+							</Grouping>
+							<Grouping>
+								<SwitchRef Name="Fire" ID="{59EE27C8-6954-450D-B30F-18478C71BE6C}"/>
+								<ItemList>
+									<ItemRef Name="Fire" ID="{6CE04C76-688B-4297-9743-29803A488068}"/>
+								</ItemList>
+							</Grouping>
+						</GroupingList>
+					</GroupingInfo>
+				</SwitchContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F81CF8EE-0787-47A5-8B23-C76214CF9DEA}" SchemaVersion="110">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{F81CF8EE-0787-47A5-8B23-C76214CF9DEA}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{9EAD2486-284D-4CBD-A62B-7E6BA1655516}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Forest_Bonus" ID="{82A4D46F-7322-40FB-BE13-81EBDCA80B0D}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="FOREST" ID="{76A6F4C0-59C8-410B-AD99-22633B9F6253}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Start" ID="{4B9819C7-8F6B-413C-BEAA-59677DA0EF5A}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Beach_Bonus" ID="{60EE736E-6FCC-41D4-BEA0-0DDB315E55EB}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Tension" ID="{E0F521EE-9E08-420D-90A6-2E8F4E94EB46}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="BEACH" ID="{6E30066B-8F4D-4308-AFB5-97DF7D8B293C}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_Sfx" ID="{127ADB91-02F4-4324-B440-E1B08B0BA498}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="CAVE" ID="{21E873E4-6835-44BD-A959-BDE5D22F4398}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="TENSION_0" ID="{180BC345-8742-4526-B8CC-10D83D3FA767}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ForestA" ID="{9D7946CB-B227-45C8-9C25-8FD5B93CC101}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="TENSION_50" ID="{BA76FB8E-B823-45E4-B8C2-648B23A96BAC}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Cave" ID="{8302ECE0-6D8D-46E4-A78F-80A15B9ED971}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Cave_Bonus" ID="{95BB9BE6-B2EA-4740-8B3E-96D5B1DFF1B2}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop_All" ID="{AB1FFE65-45B2-475B-89C1-606A49BDE358}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="TENSION_100" ID="{1016A74E-78A8-4BAE-B8A5-E35B009224D8}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Whale" ID="{15CEA6FD-2461-4C5A-8460-353D97D08D49}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Default Work Unit" ID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ForestB" ID="{F139FBCE-C72C-4E5E-9E7F-A66D59B34CB5}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Beach" ID="{E8B7EF0D-E721-4E8B-AA5D-7DA4776F4E83}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

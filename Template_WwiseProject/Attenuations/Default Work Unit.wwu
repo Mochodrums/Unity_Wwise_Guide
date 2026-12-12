@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{3B5EDDC7-7DB4-42FE-97AA-EA39A2A70F31}" SchemaVersion="110">
+	<Attenuations>
+		<WorkUnit Name="Default Work Unit" ID="{3B5EDDC7-7DB4-42FE-97AA-EA39A2A70F31}" PersistMode="Standalone"/>
+	</Attenuations>
+</WwiseDocument>

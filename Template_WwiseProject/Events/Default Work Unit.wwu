@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" SchemaVersion="110">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{03E9855E-1A38-4D72-855D-AE087DAE963A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Start" ID="{4B9819C7-8F6B-413C-BEAA-59677DA0EF5A}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{09426209-8A40-40B4-AEC2-7596ED4EB05C}" ShortID="842037916">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Master_Switch" ID="{F44E43E6-1273-42B2-A66A-E665CF007FB4}" WorkUnitID="{94AF50F5-7830-4657-9D5D-E87D0BDF588C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{7E775484-0640-42D5-ADE1-4DB1AE208239}" ShortID="337207965">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Forest" ID="{4511B69C-4B67-4578-9730-5122531EF92E}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{51B3D9D7-AB67-44D8-A868-36A4E3FA9280}" ShortID="660614342">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Beach" ID="{918F1A19-72BB-4E64-B70A-9EDC99A2B6BE}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{DFA138DD-1D31-41E7-B10C-17C44919D225}" ShortID="262156543">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Cave" ID="{CE23D6B5-1945-4277-96EF-4923B8635087}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{4CAE4A10-50B6-4EDB-AC4E-E996ECF3B310}" ShortID="31428732">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ForestA" ID="{788874EC-6183-445A-867E-A2AB8A05F77A}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{0C7311F5-C775-41A0-A51A-F0E5DAE7F712}" ShortID="1028635277">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Beach" ID="{547E9B49-FE65-45F3-8327-2DC522DB7E90}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{21381833-3FE0-4D17-A98F-4A8FD6B6E07F}" ShortID="365402058">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Zero" ID="{0815194C-90FC-4810-9230-ADA91B337A3E}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{431C5F10-6F09-45C9-9DF8-6A25F235CB91}" ShortID="736749789">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="None" ID="{8C31DA97-A0C9-4ACB-A669-7E444FD91ABF}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="CAVE" ID="{21E873E4-6835-44BD-A959-BDE5D22F4398}" ShortID="626134267">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Cave" ID="{8302ECE0-6D8D-46E4-A78F-80A15B9ED971}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="8"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{9BF97E9B-B301-4355-81FF-7859C35BAC15}" ShortID="947872967">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Cave" ID="{CE23D6B5-1945-4277-96EF-4923B8635087}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{E010F50E-999D-4F91-83B6-A59FA341CF9C}" ShortID="531454919">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Cave" ID="{E29ACAF6-ED8E-48A3-A8A9-0AC7A9390B2D}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Cave_Bonus" ID="{95BB9BE6-B2EA-4740-8B3E-96D5B1DFF1B2}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="8"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{B4CD8E37-E4F8-4896-899A-A53C3E97F704}" ShortID="472373382">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Bonus" ID="{D1F70F6C-128D-4345-9E43-EF73897CAF53}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{CC86C433-9002-4CC3-AE2D-8A5E778D6880}" ShortID="483036520">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Cave" ID="{E29ACAF6-ED8E-48A3-A8A9-0AC7A9390B2D}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="BEACH" ID="{6E30066B-8F4D-4308-AFB5-97DF7D8B293C}" ShortID="854573740">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Whale" ID="{15CEA6FD-2461-4C5A-8460-353D97D08D49}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{8767B74F-BECD-40E3-8287-A4FA3A290360}" ShortID="60297625">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Whale" ID="{F982D71C-2DAF-4C0C-9736-504FE3157607}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{ADD441DE-C3C0-4906-BB3F-2B6B247C5F1C}" ShortID="794845716">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Beach" ID="{BD2853BA-F40B-4572-8B15-851E26BA2541}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{2F2FA858-005C-47CC-B1D6-42EA995FB158}" ShortID="453157120">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Beach" ID="{918F1A19-72BB-4E64-B70A-9EDC99A2B6BE}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Beach" ID="{E8B7EF0D-E721-4E8B-AA5D-7DA4776F4E83}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{011879C3-32FD-4EE3-A08B-489A9CEEA3A8}" ShortID="497155502">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Beach" ID="{547E9B49-FE65-45F3-8327-2DC522DB7E90}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{FAD562C3-E14C-4925-BCAF-922EAB046EC7}" ShortID="510781529">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Beach" ID="{BD2853BA-F40B-4572-8B15-851E26BA2541}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{5412F0CE-FD58-40D4-B03E-A311ECE236F6}" ShortID="1007564351">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Beach" ID="{918F1A19-72BB-4E64-B70A-9EDC99A2B6BE}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Beach_Bonus" ID="{60EE736E-6FCC-41D4-BEA0-0DDB315E55EB}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="2"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{820CC792-A545-449D-BA3F-D405F3517D39}" ShortID="453830260">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Bonus" ID="{9B470102-1FDC-42AB-A684-91EE62B3FB92}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{58FDD022-4F5A-46A5-B709-4F0C3C160358}" ShortID="534717637">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Beach" ID="{BD2853BA-F40B-4572-8B15-851E26BA2541}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="FOREST" ID="{76A6F4C0-59C8-410B-AD99-22633B9F6253}" ShortID="150964585">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="17"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="ForestA" ID="{9D7946CB-B227-45C8-9C25-8FD5B93CC101}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="17"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{4B76D572-F694-43DE-A1AE-572DE54EFF57}" ShortID="275253300">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ForestA" ID="{788874EC-6183-445A-867E-A2AB8A05F77A}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{1F30545F-4AE3-42B4-AB6B-2E536D7BE29E}" ShortID="654800970">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Forest" ID="{BDA3D14B-85E2-4C4A-B856-8E9722F08F1D}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{FAD495F1-58E4-4293-B6EF-486DBAD9C67F}" ShortID="858732562">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Forest" ID="{4511B69C-4B67-4578-9730-5122531EF92E}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ForestB" ID="{F139FBCE-C72C-4E5E-9E7F-A66D59B34CB5}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="17"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{D3ED4A20-488E-4BCC-AAC7-424936120486}" ShortID="483697121">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ForestB" ID="{B3B62595-B4D1-433A-990E-154B9D3AFADE}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{36BB3256-642B-4CC0-A49B-4EA0909422B1}" ShortID="873031839">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Forest" ID="{BDA3D14B-85E2-4C4A-B856-8E9722F08F1D}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{8F2F4632-F757-4DE5-8C08-0FC50D24B9E3}" ShortID="78708443">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Forest" ID="{4511B69C-4B67-4578-9730-5122531EF92E}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Forest_Bonus" ID="{82A4D46F-7322-40FB-BE13-81EBDCA80B0D}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="17"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{6002DBA8-49C0-4AD2-ADA8-59B864201B12}" ShortID="822614080">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Bonus" ID="{616D1CBB-9A21-46F3-BAD4-236D32BC4CD8}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{944F9403-F802-4417-AB08-32DA429E6FFB}" ShortID="291040383">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Forest" ID="{BDA3D14B-85E2-4C4A-B856-8E9722F08F1D}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Tension" ID="{E0F521EE-9E08-420D-90A6-2E8F4E94EB46}" ShortID="322980448">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="18"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="TENSION_0" ID="{180BC345-8742-4526-B8CC-10D83D3FA767}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="18"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{ED88B6A3-15DD-4337-90C3-0E280138FFC2}" ShortID="131118819">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Zero" ID="{0815194C-90FC-4810-9230-ADA91B337A3E}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="TENSION_100" ID="{1016A74E-78A8-4BAE-B8A5-E35B009224D8}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="18"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{07AC5CBC-B1C1-43C2-8AFD-CCACB0C0279B}" ShortID="823818443">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Full" ID="{FE9750F0-CA85-46D6-9138-A16786087568}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="TENSION_50" ID="{BA76FB8E-B823-45E4-B8C2-648B23A96BAC}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="18"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Action Name="" ID="{26759A71-68A2-42E1-B752-C82910984C6C}" ShortID="497035296">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="22"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Half" ID="{39531EA3-4212-46C8-B8A4-9D54D1AB3BBC}" WorkUnitID="{1F5E7169-B6D2-4E86-9C4D-F8D9FFB75173}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="Stop_All" ID="{AB1FFE65-45B2-475B-89C1-606A49BDE358}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{3294CDA0-0A80-4365-A9C5-D5632339879A}" ShortID="226381314">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="3"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="5"/>
+								<Property Name="FadeTime" Type="Real64" Value="6"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Sfx" ID="{127ADB91-02F4-4324-B440-E1B08B0BA498}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="13"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{98E66D6C-7A0B-448C-8624-B7827FC6A2F6}" ShortID="93767750">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Sfx" ID="{1F89A308-A4A0-4A40-A49D-019A1B2559C5}" WorkUnitID="{18954FC1-AE92-4E85-8481-771D1C799EF0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Fts" ID="{EFC7BE1D-6DAB-4854-AC7D-0B1E50846AB6}">
+					<ChildrenList>
+						<Action Name="" ID="{DFEB689F-21E1-44F1-8FBF-3FB8953FD801}" ShortID="757525070">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Fts" ID="{E28CFCE3-DF42-4B01-B3E7-6D6AC933B89F}" WorkUnitID="{18954FC1-AE92-4E85-8481-771D1C799EF0}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

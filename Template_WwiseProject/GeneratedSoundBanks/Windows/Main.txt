@@ -1,0 +1,93 @@
+Event	ID	Name			Wwise Object Path	Notes
+	38549221	TENSION_100			\Default Work Unit\Tension\TENSION_100	
+	452547817	Stop_All			\Default Work Unit\Stop_All	
+	562151499	TENSION_50			\Default Work Unit\Tension\TENSION_50	
+	1281810935	Start			\Default Work Unit\Start	
+	1334989106	Beach_Bonus			\Default Work Unit\BEACH\Beach_Bonus	
+	1732344824	ForestB			\Default Work Unit\FOREST\ForestB	
+	1732344827	ForestA			\Default Work Unit\FOREST\ForestA	
+	2191799932	TENSION_0			\Default Work Unit\Tension\TENSION_0	
+	2538959999	Play_Fts			\Default Work Unit\Play_Fts	
+	2774797848	Whale			\Default Work Unit\BEACH\Whale	
+	3141129795	Play_Sfx			\Default Work Unit\Play_Sfx	
+	3819098726	Cave_Bonus			\Default Work Unit\CAVE\Cave_Bonus	
+	3860124422	Forest_Bonus			\Default Work Unit\FOREST\Forest_Bonus	
+	4075332698	Beach			\Default Work Unit\BEACH\Beach	
+	4122393694	Cave			\Default Work Unit\CAVE\Cave	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	999249646	Fts			\Default Work Unit\Fts	
+
+Switch	ID	Name	Switch Group			Notes
+	841620460	Concrete	Fts			
+	2678880713	Fire	Fts			
+	4248645337	Grass	Fts			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	540604660	Beach_Whale			\Default Work Unit\Switches_Bonus\Beach_Whale	
+	635963960	ForestA_B			\Default Work Unit\Switches_Bonus\ForestA_B	
+	1334989106	Beach_Bonus			\Default Work Unit\Switches_Bonus\Beach_Bonus	
+	1571361561	Tension			\Default Work Unit\Tension	
+	3819098726	Cave_Bonus			\Default Work Unit\Switches_Bonus\Cave_Bonus	
+	3860124422	Forest_Bonus			\Default Work Unit\Switches_Bonus\Forest_Bonus	
+	4056684167	Master			\Default Work Unit\Master	
+
+State	ID	Name	State Group			Notes
+	748895195	None	Beach_Whale			
+	2774797848	Whale	Beach_Whale			
+	4075332698	Beach	Beach_Whale			
+	748895195	None	ForestA_B			
+	1732344824	ForestB	ForestA_B			
+	1732344827	ForestA	ForestA_B			
+	748895195	None	Beach_Bonus			
+	2356001030	Bonus	Beach_Bonus			
+	4075332698	Beach	Beach_Bonus			
+	748895195	None	Tension			
+	766521211	Zero	Tension			
+	2510516222	Full	Tension			
+	3633416822	Half	Tension			
+	748895195	None	Cave_Bonus			
+	2356001030	Bonus	Cave_Bonus			
+	4122393694	Cave	Cave_Bonus			
+	491961918	Forest	Forest_Bonus			
+	748895195	None	Forest_Bonus			
+	2356001030	Bonus	Forest_Bonus			
+	491961918	Forest	Master			
+	748895195	None	Master			
+	4075332698	Beach	Master			
+	4122393694	Cave	Master			
+
+Custom State	ID	Name	State Group	Owner		Notes
+	46922723	Half	Tension	\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer3		
+	879043282	Zero	Tension	\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer3		
+	923743036	Zero	Tension	\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer2		
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	27111714	FSTLayer3	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGA3.3_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer3		3686496
+	28982990	FSTLayer3	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGA3.2_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer3		3686496
+	43495762	JGTRAN_BtoA	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGTRAN_BtoA_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_B\JGTRAN_BtoA\JGTRAN_BtoA		1236560
+	61963478	JGINTRO	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGINTRO_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\INTRO\JGINTRO		3686496
+	136023569	BONOSending	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\BONOSending_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Beach\Bonus\BONOSending\BONOSending		877812
+	244847962	BONOSIntro	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\BONOSIntro_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Beach\Bonus\BONOSIntro\BONOSIntro		877812
+	320118429	LOOP A	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\LOOP A_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Beach\Beach\Beach\LOOP A\LOOP A		11641424
+	470388250	Concrete02	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Concrete02_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Fts\Concrete\Concrete02		32182
+	516311306	loop	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGB2.2_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_B\Loop\loop		3686496
+	520008135	Sfx	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Cartoon, Boing, Climb, Run SND5930 1_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Sfx		373644
+	560972495	JGB2INTRO01	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGB2INTRO02_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_B\Intro\JGB2INTRO01		3686496
+	605866825	FSTLayer3	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGA3.1_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer3		3686496
+	611521703	Fire01	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Fire01_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Fts\Fire\Fire01		69664
+	627510465	Grass01	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Grass01_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Fts\Grass\Grass01		29784
+	663243034	FSTLayer1	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGA1_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer1		3686496
+	709315332	Fire02	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Fire02_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Fts\Fire\Fire02		85044
+	745498317	JGB2INTRO01	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGB2INTRO01_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_B\Intro\JGB2INTRO01		3686496
+	757849556	CaveIntro	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\CaveIntro_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Cave\Cave\IntroCave\CaveIntro		4244308
+	805478359	Grass02	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Grass02_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Fts\Grass\Grass02		26074
+	853663299	Cave	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Cave_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Cave\Cave\Cave\Cave		11520096
+	947051669	LOOP B	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\LOOP B_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Beach\Beach\Beach_Whale\Whale\LOOP B		9830560
+	951695538	loop	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGB2.1_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_B\Loop\loop		3686496
+	963234928	Concrete01	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\Concrete01_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Fts\Concrete\Concrete01		57930
+	1006519347	BONOSLoop	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\BONOSLoop_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Beach\Bonus\BONOSLoop\BONOSLoop		1755524
+	1023469348	BETRAN	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\BETRAN_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Beach\Beach\Beach_Whale\Trans_to_Whale\BETRAN		717712
+	1031359742	JGTRAN_AtoB	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGTRAN_AtoB_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_B\JGTRAN_AtoB\JGTRAN_AtoB		1382496
+	1053262650	FSTLayer2	Z:\Volumes\Librerias\ProgrammingIndieGameSound_MTEC340\FINAL\Wow\Template_WwiseProject\.cache\Windows\SFX\JGA2_D79FB2B7.wem		\Interactive Music Hierarchy\Default Work Unit\Master_Switch\Forest\Forest\Forest_A\Forest\FSTLayer2		3686496
+

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{DD8086B6-A328-4E2A-A683-7D5272B59B5B}" SchemaVersion="110">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{DD8086B6-A328-4E2A-A683-7D5272B59B5B}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{5A38D6EC-15EE-40F6-AE08-73409C7454A4}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Start" ID="{4B9819C7-8F6B-413C-BEAA-59677DA0EF5A}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ForestA" ID="{9D7946CB-B227-45C8-9C25-8FD5B93CC101}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Beach" ID="{E8B7EF0D-E721-4E8B-AA5D-7DA4776F4E83}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="0" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_All" ID="{AB1FFE65-45B2-475B-89C1-606A49BDE358}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ForestB" ID="{F139FBCE-C72C-4E5E-9E7F-A66D59B34CB5}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Whale" ID="{15CEA6FD-2461-4C5A-8460-353D97D08D49}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Cave" ID="{8302ECE0-6D8D-46E4-A78F-80A15B9ED971}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Forest_Bonus" ID="{82A4D46F-7322-40FB-BE13-81EBDCA80B0D}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Beach_Bonus" ID="{60EE736E-6FCC-41D4-BEA0-0DDB315E55EB}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Cave_Bonus" ID="{95BB9BE6-B2EA-4740-8B3E-96D5B1DFF1B2}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="2" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="TENSION_0" ID="{180BC345-8742-4526-B8CC-10D83D3FA767}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="4" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="TENSION_50" ID="{BA76FB8E-B823-45E4-B8C2-648B23A96BAC}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="4" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="TENSION_100" ID="{1016A74E-78A8-4BAE-B8A5-E35B009224D8}" WorkUnitID="{03E9855E-1A38-4D72-855D-AE087DAE963A}"/>
+							<Position X="4" Y="2"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="Tension_Forest" ID="{2F5726A0-83DD-4BB9-9BC4-FD9EAF689F2C}"/>
+							<Value>0</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Beach" ID="{918F1A19-72BB-4E64-B70A-9EDC99A2B6BE}"/>
+						<CurrentStateRef Name="Forest" ID="{4511B69C-4B67-4578-9730-5122531EF92E}"/>
+						<CurrentStateRef Name="ForestB" ID="{B3B62595-B4D1-433A-990E-154B9D3AFADE}"/>
+						<CurrentStateRef Name="Beach" ID="{547E9B49-FE65-45F3-8327-2DC522DB7E90}"/>
+						<CurrentStateRef Name="Zero" ID="{0815194C-90FC-4810-9230-ADA91B337A3E}"/>
+						<CurrentStateRef Name="Forest" ID="{BDA3D14B-85E2-4C4A-B856-8E9722F08F1D}"/>
+						<CurrentStateRef Name="Cave" ID="{CE23D6B5-1945-4277-96EF-4923B8635087}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Concrete" ID="{92A9CA03-061B-490F-9060-7843C60E327B}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

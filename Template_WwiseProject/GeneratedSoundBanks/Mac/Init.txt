@@ -1,0 +1,41 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	540604660	Beach_Whale			\Default Work Unit\Switches_Bonus\Beach_Whale	
+	635963960	ForestA_B			\Default Work Unit\Switches_Bonus\ForestA_B	
+	1334989106	Beach_Bonus			\Default Work Unit\Switches_Bonus\Beach_Bonus	
+	1571361561	Tension			\Default Work Unit\Tension	
+	3819098726	Cave_Bonus			\Default Work Unit\Switches_Bonus\Cave_Bonus	
+	3860124422	Forest_Bonus			\Default Work Unit\Switches_Bonus\Forest_Bonus	
+	4056684167	Master			\Default Work Unit\Master	
+
+State	ID	Name	State Group			Notes
+	748895195	None	Beach_Whale			
+	2774797848	Whale	Beach_Whale			
+	4075332698	Beach	Beach_Whale			
+	748895195	None	ForestA_B			
+	1732344824	ForestB	ForestA_B			
+	1732344827	ForestA	ForestA_B			
+	748895195	None	Beach_Bonus			
+	2356001030	Bonus	Beach_Bonus			
+	4075332698	Beach	Beach_Bonus			
+	748895195	None	Tension			
+	766521211	Zero	Tension			
+	2510516222	Full	Tension			
+	3633416822	Half	Tension			
+	748895195	None	Cave_Bonus			
+	2356001030	Bonus	Cave_Bonus			
+	4122393694	Cave	Cave_Bonus			
+	491961918	Forest	Forest_Bonus			
+	748895195	None	Forest_Bonus			
+	2356001030	Bonus	Forest_Bonus			
+	491961918	Forest	Master			
+	748895195	None	Master			
+	4075332698	Beach	Master			
+	4122393694	Cave	Master			
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+
